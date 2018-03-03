@@ -10,4 +10,4 @@ This's file " .sql " of:
 1. basic_data_tbl_districts
 1. basic_data_tbl_subdistricts
   
-if you found some issue, please contact me for help to fulfill.
+if you found some issue, please contact me for fulfill.
